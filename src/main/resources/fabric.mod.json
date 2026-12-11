@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "poisn",
+	"version": "${version}",
+	"name": "POISN",
+	"description": "POISN - Utility-Mod mit Sell-Makro, Marktpreisen, Taschenrechner und Statistiken.",
+	"authors": ["POISN"],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["net.poisn.PoisnMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.1",
+		"minecraft": ">=26.2-",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
