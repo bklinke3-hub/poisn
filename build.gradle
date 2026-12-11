@@ -11,7 +11,9 @@ base {
 }
 
 repositories {
-	// Fabric-Maven wird von Loom automatisch eingebunden
+	maven { url = 'https://libraries.minecraft.net/' }
+	maven { url = 'https://maven.fabricmc.net/' }
+	mavenCentral()
 }
 
 dependencies {
