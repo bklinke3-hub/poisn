@@ -16,6 +16,16 @@ repositories {
 	mavenCentral()
 }
 
+// Loom holt org.lwjgl nur von Maven Central. Mojangs gepatchte
+// FreeType-Bibliothek liegt aber nur bei libraries.minecraft.net.
+repositories.configureEach { repo ->
+	println "[POISN] Repository: ${repo.name}"
+	if (repo instanceof MavenArtifactRepository && repo.name.toLowerCase().contains('lwjgl')) {
+		println "[POISN] Biege ${repo.name} auf libraries.minecraft.net um"
+		repo.url = uri('https://libraries.minecraft.net/')
+	}
+}
+
 dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
